@@ -1,0 +1,16 @@
+dtc_code,system,description,severity,mil_status,subsystem,domain
+P0301,Powertrain,Engine misfire detected - cylinder 1,High,MIL_Requested,Engine,Powertrain
+P0420,Powertrain,Catalyst system efficiency below threshold,Medium,MIL_Requested,Exhaust,Powertrain
+P0171,Powertrain,System too lean - bank 1,Medium,MIL_Requested,Fuel/Air,Powertrain
+P0456,Powertrain,Evaporative emission system leak detected - very small leak,Low,No_MIL,EVAP,Powertrain
+U0100,Network,Lost communication with ECM/PCM,High,MIL_Not_Required,CAN Network,Electrical
+U0140,Network,Lost communication with body control module,Medium,MIL_Not_Required,Body Network,Electrical
+B11A2,Body,Body system sensor signal out of range,Low,No_MIL,Body Sensors,Body
+C0035,Chassis,Wheel speed sensor circuit malfunction,High,MIL_Requested,ABS,Chassis
+C0040,Chassis,Wheel speed sensor circuit malfunction - alternate channel,High,MIL_Requested,ABS,Chassis
+P0500,Powertrain,Vehicle speed sensor malfunction,Medium,MIL_Requested,Speed Signal,Powertrain
+P0562,Powertrain,System voltage low,Medium,MIL_Requested,Electrical Supply,Powertrain
+U1000,Network,CAN communication data error - simulated OEM code,Medium,MIL_Not_Required,CAN Network,Electrical
+B12C1,Body,Door module communication anomaly - simulated OEM code,Low,No_MIL,Door Module,Body
+P0101,Powertrain,Mass air flow range/performance,Medium,MIL_Requested,Air Intake,Powertrain
+P0133,Powertrain,O2 sensor slow response,Medium,MIL_Requested,Emissions,Powertrain
