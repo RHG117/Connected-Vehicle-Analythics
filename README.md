@@ -57,6 +57,8 @@ The project uses five relational tables stored in PostgreSQL.
 | `repair_records` | 6,324 | Repair history, service actions, labor hours, warranty costs, and root cause information |
 | **Total** | **44,539** | **Records across all five tables** |
 
+The database consists of five relational tables connected through primary and foreign keys, linking vehicle information, diagnostic events, telemetry data, and repair records.
+
 ![Connected Vehicle Analytics ERD](ERD%20Relation%20diagram.png)
 ### Main Data Fields
 
