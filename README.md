@@ -263,7 +263,12 @@ connected-vehicle-analytics/
 │   ├── database_setup.sql
 │   └── analysis_queries.sql
 │
-└── requirements.txt
+├── Tables
+│   ├── vehicles.csv
+│   ├── dtc_catalog.csv
+│   ├── dtc_events.csv
+│   ├── telemetry.csv
+│   └── repair_records.csv
 ```
 
 The `sql/` directory contains the database preparation scripts and analytical queries. The Jupyter Notebook documents the Python-based analysis and its results.
